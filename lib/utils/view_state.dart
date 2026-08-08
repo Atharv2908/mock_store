@@ -1,0 +1,1 @@
+enum ViewStatus { loading, loaded, empty, error, noInternet }
